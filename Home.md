@@ -16,6 +16,7 @@ Curatarr analyzes what you and your users have watched, then generates tailored 
 - [[Trakt Integration]] - Sync watch history & export lists
 - [[MDBList Integration]] - Export to shareable lists (Kometa/PMM)
 - [[Simkl Integration]] - Anime-focused tracking & discovery
+- [[Agregarr Integration]] - Plex collections with placeholders (via MDBList)
 
 ## Features
 

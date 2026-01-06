@@ -32,6 +32,7 @@ External recommendations can be pushed to:
 - [[Radarr Integration]] - Auto-add movies
 - [[MDBList Integration]] - Export to shareable lists
 - [[Simkl Integration]] - Export to Simkl watchlist
+- [[Agregarr Integration]] - Plex collections with placeholders (via MDBList)
 
 ## Configuration
 
