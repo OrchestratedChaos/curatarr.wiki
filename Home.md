@@ -14,6 +14,7 @@ Curatarr analyzes what you and your users have watched, then generates tailored 
 - [[Sonarr Integration]] - Auto-add TV recommendations
 - [[Radarr Integration]] - Auto-add movie recommendations
 - [[Trakt Integration]] - Sync watch history & export lists
+- [[MDBList Integration]] - Export to shareable lists (Kometa/PMM)
 
 ## Features
 

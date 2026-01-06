@@ -23,6 +23,7 @@ All config files are in the `config/` directory:
 - `trakt.yml` - Trakt integration
 - `sonarr.yml` - Sonarr integration
 - `radarr.yml` - Radarr integration
+- `mdblist.yml` - MDBList integration
 
 ### How do I exclude genres for a user?
 In `config/config.yml`:
@@ -73,6 +74,11 @@ display:
 
 ### "Quality profile not found"
 Profile names must match exactly (case-insensitive). Check your Sonarr/Radarr settings for exact profile names.
+
+### MDBList "Invalid API key"
+1. Verify your API key from [mdblist.com/preferences](https://mdblist.com/preferences/)
+2. Check for extra spaces or quotes in the config
+3. Re-run setup wizard to reconfigure
 
 ## Performance
 

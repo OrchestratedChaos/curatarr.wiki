@@ -30,6 +30,7 @@ External recommendations can be pushed to:
 - [[Trakt Integration]] - Export as Trakt lists
 - [[Sonarr Integration]] - Auto-add TV shows
 - [[Radarr Integration]] - Auto-add movies
+- [[MDBList Integration]] - Export to shareable lists
 
 ## Configuration
 
