@@ -38,9 +38,11 @@ users:
 ### How do I change the number of recommendations?
 In `config/tuning.yml`:
 ```yaml
-display:
-  movie_limit: 50  # Movies per collection
-  tv_limit: 20     # Shows per collection
+movies:
+  limit_results: 50  # Movies per user
+
+tv:
+  limit_results: 20  # Shows per user
 ```
 
 ## Plex
@@ -90,7 +92,7 @@ Profile names must match exactly (case-insensitive). Check your Sonarr/Radarr se
 
 ### Curatarr is slow
 1. First run is always slow - subsequent runs use cache
-2. Reduce `movie_limit` and `tv_limit` in tuning.yml
+2. Reduce `limit_results` in movies/tv sections of tuning.yml
 3. Reduce number of users being processed
 
 ### High memory usage

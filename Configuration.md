@@ -11,6 +11,8 @@ All configuration files live in the `config/` directory.
 | `trakt.yml` | Trakt integration settings |
 | `sonarr.yml` | Sonarr integration settings |
 | `radarr.yml` | Radarr integration settings |
+| `mdblist.yml` | MDBList export settings |
+| `simkl.yml` | Simkl integration settings |
 
 ## config.yml (Required)
 
@@ -54,34 +56,36 @@ users:
 Fine-tune the recommendation algorithm:
 
 ```yaml
-weights:
-  genre: 0.30
-  cast: 0.25
-  director: 0.15
-  keywords: 0.15
-  language: 0.10
-  year: 0.05
+movies:
+  limit_results: 50
+  weights:
+    keyword: 0.50          # Most specific signal
+    genre: 0.25            # Baseline preference
+    actor: 0.20            # Cast matching
+    director: 0.05         # Style indicator
 
-display:
-  movie_limit: 50          # Max movies per collection
-  tv_limit: 20             # Max shows per collection
-  collection_prefix: ""    # Prefix for collection names
+tv:
+  limit_results: 20
+  weights:
+    keyword: 0.50
+    genre: 0.25
+    actor: 0.20
+    studio: 0.05           # Network/studio preference
 
-scoring:
-  recency_boost: true      # Boost recent watches
-  recency_half_life: 180   # Days for recency decay
-  min_relevance_score: 0.5 # For external recommendations
+recency_decay:
+  enabled: true
+  days_0_30: 1.0           # Recent: full weight
+  days_31_90: 0.75         # 1-3 months: 75%
+  days_91_180: 0.50        # 3-6 months: 50%
 ```
 
 ### Scoring Weights
 
-Weights must sum to 1.0:
-- **genre** - How much genre matching matters
-- **cast** - Actor/actress matching
-- **director** - Director matching
-- **keywords** - TMDB keyword matching
-- **language** - Original language preference
-- **year** - Release year similarity
+Default weights (must sum to 1.0):
+- **keyword** (0.50) - TMDB keywords, themes, topics (most specific)
+- **genre** (0.25) - Genre matching
+- **actor** (0.20) - Cast/actor matching
+- **director/studio** (0.05) - Director (movies) or studio (TV)
 
 ## trakt.yml (Optional)
 
@@ -94,6 +98,14 @@ See [[Sonarr Integration]] for details.
 ## radarr.yml (Optional)
 
 See [[Radarr Integration]] for details.
+
+## mdblist.yml (Optional)
+
+See [[MDBList Integration]] for details.
+
+## simkl.yml (Optional)
+
+See [[Simkl Integration]] for details.
 
 ## Environment Variables
 

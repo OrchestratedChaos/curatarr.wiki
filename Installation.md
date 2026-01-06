@@ -42,23 +42,28 @@ docker compose run --rm curatarr
 ### TMDB
 - Free API key from [TMDB](https://www.themoviedb.org/settings/api)
 
-### Optional
-- **Trakt** - For watch history sync and list export
-- **Sonarr** - For auto-adding TV recommendations
-- **Radarr** - For auto-adding movie recommendations
+### Optional Integrations
+- **Trakt** - Watch history import, discovery, list export
+- **Sonarr** - Auto-add TV recommendations
+- **Radarr** - Auto-add movie recommendations
+- **MDBList** - Export to shareable lists (works with Agregarr/Kometa)
+- **Simkl** - Anime-focused tracking and discovery
 
 ## First Run
 
 First run takes 5-10 minutes to analyze your library. After that, runs are fast (using cached data).
 
 The setup wizard will prompt you for:
-1. Plex URL and token
-2. Movie and TV library names
-3. TMDB API key
-4. Plex usernames to generate recommendations for
-5. Optional: Trakt integration
-6. Optional: Sonarr integration
-7. Optional: Radarr integration
+1. TMDB API key
+2. Plex URL
+3. Plex token
+4. Plex usernames
+5. Library names
+6. Optional: Trakt integration
+7. Optional: Sonarr integration
+8. Optional: Radarr integration
+9. Optional: MDBList integration
+10. Optional: Simkl integration
 
 ## Scheduling
 
