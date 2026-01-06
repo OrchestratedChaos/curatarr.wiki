@@ -31,6 +31,7 @@ External recommendations can be pushed to:
 - [[Sonarr Integration]] - Auto-add TV shows
 - [[Radarr Integration]] - Auto-add movies
 - [[MDBList Integration]] - Export to shareable lists
+- [[Simkl Integration]] - Export to Simkl watchlist
 
 ## Configuration
 

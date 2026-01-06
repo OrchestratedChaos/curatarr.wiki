@@ -24,6 +24,7 @@ All config files are in the `config/` directory:
 - `sonarr.yml` - Sonarr integration
 - `radarr.yml` - Radarr integration
 - `mdblist.yml` - MDBList integration
+- `simkl.yml` - Simkl integration
 
 ### How do I exclude genres for a user?
 In `config/config.yml`:
@@ -79,6 +80,11 @@ Profile names must match exactly (case-insensitive). Check your Sonarr/Radarr se
 1. Verify your API key from [mdblist.com/preferences](https://mdblist.com/preferences/)
 2. Check for extra spaces or quotes in the config
 3. Re-run setup wizard to reconfigure
+
+### Simkl "Invalid or expired token"
+1. Re-run setup wizard (Step 10) to re-authenticate
+2. Or manually get new token via PIN auth at simkl.com/pin
+3. Update `access_token` in simkl.yml
 
 ## Performance
 
