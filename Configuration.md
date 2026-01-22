@@ -46,10 +46,23 @@ You can customize recommendations per user:
 users:
   preferences:
     kids:
-      excluded_genres: [Horror, Thriller, Crime]
+      exclude_genres: [Horror, Thriller, Crime]
+      max_rating: PG  # Only G and PG content
     john:
-      excluded_genres: [Animation]
+      exclude_genres: [Animation]
+    home:
+      max_rating: PG-13  # Filters out R, NC-17
 ```
+
+### Content Rating Filter
+
+The `max_rating` setting filters out content above the specified rating:
+
+**Movies:** `G` < `PG` < `PG-13` < `R` < `NC-17`
+
+**TV:** `TV-Y` < `TV-Y7` < `TV-G` < `TV-PG` < `TV-14` < `TV-MA`
+
+Set `max_rating: PG` to only allow G and PG movies. Set `max_rating: TV-PG` to only allow TV-Y through TV-PG shows.
 
 ## tuning.yml (Optional)
 
