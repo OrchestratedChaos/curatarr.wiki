@@ -72,12 +72,30 @@ tv:
     actor: 0.20
     studio: 0.05           # Network/studio preference
 
+collections:
+  private_collections: true  # Each user only sees their own recommendations (default)
+
 recency_decay:
   enabled: true
   days_0_30: 1.0           # Recent: full weight
   days_31_90: 0.75         # 1-3 months: 75%
   days_91_180: 0.50        # 3-6 months: 50%
 ```
+
+### Private Collections
+
+By default, each user only sees their own recommendations—not other users'. This uses Plex's label restriction feature with exclude mode.
+
+**How it works:**
+- Each user's recommendations get labeled (e.g., `Recommended_Jason`)
+- Plex restrictions exclude other users' labels from each user's view
+- Users see their full library + their own recs, just not other users' recs
+
+**Caveats:**
+- Server admin always sees all (Plex limitation)
+- Only works on Library tab—Home/Recommended screens ignore restrictions (Plex bug)
+
+Set `private_collections: false` to allow users to see each other's recommendation collections.
 
 ### Scoring Weights
 

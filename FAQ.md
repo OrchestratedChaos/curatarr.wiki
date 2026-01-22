@@ -14,6 +14,9 @@ No. You need admin access to the Plex server to read watch history and create co
 ### Can multiple users have different recommendations?
 Yes! Each Plex user gets their own personalized collection based on their individual watch history.
 
+### Can users see each other's recommendations?
+No! By default, private collections are enabled—each user only sees their own recommendations in the Library tab, not other users'. The admin/server owner always sees all collections (Plex limitation). Note that Home/Recommended screens ignore restrictions (Plex bug). Disable with `private_collections: false` in tuning.yml if you want shared visibility.
+
 ## Configuration
 
 ### Where are the config files?
